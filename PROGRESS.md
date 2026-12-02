@@ -5,7 +5,7 @@
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
 - [x] 3. English font
-- [ ] 4. Batch translation — 87 / 26095 lines
+- [ ] 4. Batch translation — 8520 / 26095 lines
 - [ ] 5. Full draft
 - [ ] 6. QA pass 1
 - [ ] 7. QA pass 2
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: FE5 proportional VWF MIPS engine (4240B, 0 R3000A hazards) + 27 half-width FE5 digits + borderless Title URL; verified live on SwanStation (Title, Load Menu, Opening Cathedral Dialogue)
+Note: 8,520 of 26,095 lines are translated so far (32%).
 Updated: 2026-12-02
