@@ -3,7 +3,7 @@
 <!-- Read by gametranslate.us every hour. Written by `python tools/lean.py progress`; do not edit by hand. -->
 
 - [x] 1. Reverse engineering
-- [ ] 2. Script extraction
+- [x] 2. Script extraction
 - [ ] 3. English font
 - [ ] 4. Batch translation — 87 / 26095 lines
 - [ ] 5. Full draft
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Analyzed SLPS_015.40 (18 tables) + 188 SC*.DAT (356 .BINs) + 12x12 font (1,876 glyphs)
+Note: Extracted 26,095 records; 100% byte-identical round-trip PASSED (CRC32 ABA2CAB1)
 Updated: 2026-12-02
