@@ -13,7 +13,7 @@
 - [x] 9. QA pass 4
 - [x] 10. Final 4-step audit
 - [x] 11. Human QA
-- [ ] 12. Packaging for release
+- [x] 12. Packaging for release
 
-Note: Completed visual UI checks, fixed battle gauge and auto-battle alignment issues, and verified all five audit passes
+Note: Packaged version 1.0 English patch, complete walkthrough guide bundle, and full voiced gameplay showcase video
 Updated: 2026-12-02
