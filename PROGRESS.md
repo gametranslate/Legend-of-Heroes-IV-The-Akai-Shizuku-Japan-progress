@@ -5,7 +5,7 @@
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
 - [x] 3. English font
-- [ ] 4. Batch translation — 19877 / 26095 lines
+- [ ] 4. Batch translation — 25347 / 26095 lines
 - [ ] 5. Full draft
 - [ ] 6. QA pass 1
 - [ ] 7. QA pass 2
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: 19,877 of 26,095 lines are translated so far (76%).
+Note: 25,347 of 26,095 lines are translated so far (97%).
 Updated: 2026-12-02
